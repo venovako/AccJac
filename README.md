@@ -21,7 +21,7 @@ In the `src` subdirectory, run
 make [ABI=lp64|ilp64] [CUTOFF=0.8] [LAPACK=...] [LIBPVN=../../libpvn] [CGIC=../../cgic] [ANIMATE=ppe] [all|help|clean]
 ```
 
-Please see the examples in `etc/build_gf.sh` and `etc/build_ifx.sh`.
+Please see the examples in `etc/build-gf.sh` and `etc/build-ifx.sh`.
 
 ## Running
 
