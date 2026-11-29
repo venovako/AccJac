@@ -6,5 +6,5 @@ make COMPILER=clang COMPILER_PREFIX=$1 NDEBUG=3 SAFE=SV2,NRM OPENMP=0 GMP=$HOME/
 cd ../../cgic
 make -f Makefile.pvn clean all
 cd ../AccJac/src
-make CGIC=../../cgic clean all
+make CGIC=../../cgic LAPACK=../../lapack clean all
 cd ../etc
